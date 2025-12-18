@@ -1,0 +1,372 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a0a0a;
+}
+
+.nav{
+  display: flex;
+  background-color: #000000;
+  color: white;
+  justify-content: space-around;
+  align-items: center;
+  cursor: pointer;
+  height: 4rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 20px rgba(0, 123, 255, 0.5);
+  border-bottom: 2px solid #007bff;
+}
+
+.heading{
+  font-weight: bolder;
+  font-size: 1.5rem;
+  color: white;
+  font-style: italic;
+}
+
+.list{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  list-style: none;
+  gap: 30px;
+  font-size: 1.1rem;
+}
+
+.list a{
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.list a:hover{
+  color: #007bff;
+  transform: scale(1.1);
+}
+
+.list li:hover{
+  color: #007bff;
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+/* Home Section Styles */
+.home-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  padding: 50px 100px;
+  gap: 80px;
+  background: linear-gradient(135deg, #000000 0%, #1a1a2e 50%, #0f3460 100%);
+}
+
+.left{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInLeft 1s ease;
+}
+
+.profile{
+  width: 400px;
+  height: 300px;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center;
+  border: 8px solid #007bff;
+  box-shadow: 0 0 40px rgba(0, 123, 255, 0.6),
+              0 0 60px rgba(0, 123, 255, 0.4),
+              0 10px 40px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+  filter: brightness(1.1);
+}
+
+.profile:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 50px rgba(0, 123, 255, 0.8),
+              0 0 80px rgba(0, 123, 255, 0.6);
+}
+
+.Right{
+  flex: 1;
+  color: white;
+  animation: fadeInRight 1s ease;
+}
+
+.Right h1{
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 0 0 20px rgba(0, 123, 255, 0.5);
+}
+
+.Right h2{
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #007bff;
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(0, 123, 255, 0.8);
+}
+
+.Right p{
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+  background: rgba(0, 123, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 123, 255, 0.3);
+  margin-bottom: 20px;
+}
+
+/* Animations */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===========================
+   RESPONSIVE - TABLETS (1024px)
+   =========================== */
+@media (max-width: 1024px) {
+  .nav{
+    padding: 0 30px;
+  }
+
+  .heading{
+    font-size: 1.3rem;
+  }
+
+  .list{
+    gap: 20px;
+    font-size: 1rem;
+  }
+
+  .home-container{
+    padding: 40px 60px;
+    gap: 50px;
+  }
+
+  .profile{
+    width: 350px;
+    height: 270px;
+  }
+
+  .Right h1{
+    font-size: 3rem;
+  }
+
+  .Right h2{
+    font-size: 1.8rem;
+  }
+
+  .Right p{
+    font-size: 1rem;
+    padding: 25px;
+  }
+}
+
+/* ===========================
+   RESPONSIVE - MOBILE (768px)
+   =========================== */
+@media (max-width: 768px) {
+  .nav{
+    flex-direction: column;
+    height: auto;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .heading{
+    font-size: 1.2rem;
+  }
+
+  .list{
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.95rem;
+    justify-content: center;
+  }
+
+  .home-container{
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 40px;
+    min-height: auto;
+  }
+  
+  .profile{
+    width: 280px;
+    height: 220px;
+    border: 6px solid #007bff;
+  }
+
+  .left{
+    order: 1;
+  }
+
+  .Right{
+    order: 2;
+  }
+  
+  .Right h1{
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  
+  .Right h2{
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  .Right p{
+    font-size: 1rem;
+    padding: 20px;
+    text-align: left;
+    margin-bottom: 15px;
+  }
+}
+
+/* ===========================
+   RESPONSIVE - SMALL MOBILE (480px)
+   =========================== */
+@media (max-width: 480px) {
+  .nav{
+    padding: 12px 15px;
+    gap: 12px;
+  }
+
+  .heading{
+    font-size: 1.1rem;
+  }
+
+  .list{
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+
+  .home-container{
+    padding: 25px 15px;
+    gap: 30px;
+  }
+
+  .profile{
+    width: 240px;
+    height: 190px;
+    border: 5px solid #007bff;
+  }
+
+  .Right h1{
+    font-size: 2rem;
+  }
+
+  .Right h2{
+    font-size: 1.3rem;
+  }
+
+  .Right p{
+    font-size: 0.9rem;
+    padding: 18px;
+    line-height: 1.6;
+  }
+}
+
+/* ===========================
+   RESPONSIVE - EXTRA SMALL (375px)
+   =========================== */
+@media (max-width: 375px) {
+  .nav{
+    padding: 10px 12px;
+  }
+
+  .heading{
+    font-size: 1rem;
+  }
+
+  .list{
+    gap: 6px;
+    font-size: 0.8rem;
+  }
+
+  .home-container{
+    padding: 20px 12px;
+  }
+
+  .profile{
+    width: 220px;
+    height: 175px;
+  }
+
+  .Right h1{
+    font-size: 1.8rem;
+  }
+
+  .Right h2{
+    font-size: 1.2rem;
+  }
+
+  .Right p{
+    font-size: 0.85rem;
+    padding: 15px;
+  }
+}
+
+/* ===========================
+   LARGE SCREENS (1440px+)
+   =========================== */
+@media (min-width: 1440px) {
+  .home-container{
+    padding: 80px 150px;
+    max-width: 1600px;
+    margin: 0 auto;
+  }
+
+  .profile{
+    width: 450px;
+    height: 350px;
+  }
+
+  .Right h1{
+    font-size: 4rem;
+  }
+
+  .Right h2{
+    font-size: 2.3rem;
+  }
+
+  .Right p{
+    font-size: 1.2rem;
+    padding: 35px;
+  }
+}
