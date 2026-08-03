@@ -1,6 +1,6 @@
-import React from 'react';
-import Navbar from './Navbar';
-import img from '../assets/awais.png';
+import React from "react";
+import Navbar from "./Navbar";
+import img from "../assets/awais.jpg";
 
 const Home = () => {
   return (
@@ -13,6 +13,9 @@ const Home = () => {
               className="profile-img"
               src={img}
               alt="Profile of Awais, MERN Stack Developer"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
             />
           </div>
         </div>
@@ -23,14 +26,13 @@ const Home = () => {
           <h2 className="home-subtitle">MERN Stack Developer</h2>
           <p className="home-description">
             I am a dedicated MERN stack developer with a strong interest in
-            building modern, scalable, and user-focused web applications. I
-            work with MongoDB, Express.js, React, and Node.js to create clean,
+            building modern, scalable, and user-focused web applications. I work
+            with MongoDB, Express.js, React, and Node.js to create clean,
             efficient, and responsive solutions. I enjoy turning ideas into
-            functional products, writing well-structured code, and
-            continuously improving my development skills. With a passion for
-            learning and real-world project experience, I aim to deliver
-            impactful digital experiences through thoughtful design and
-            reliable performance.
+            functional products, writing well-structured code, and continuously
+            improving my development skills. With a passion for learning and
+            real-world project experience, I aim to deliver impactful digital
+            experiences through thoughtful design and reliable performance.
           </p>
         </div>
       </div>
